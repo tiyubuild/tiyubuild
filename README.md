@@ -1,8 +1,8 @@
 <!--
-  GitHub profile README — Wojciech Janeczek (@tiyubuild)
+  GitHub profile README — TiYu (@tiyubuild)
 -->
 
-<h1 align="center">Wojciech Janeczek</h1>
+<h1 align="center">TiYu</h1>
 <p align="center"><b>Game-Server &amp; Backend Developer</b></p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 ### About me
 
 ```yaml
-name:       Wojciech Janeczek
+name:       TiYu
 role:       Game-server & backend developer
 based_in:   Poland
 experience: 8,000+ hours building multiplayer roleplay servers (FiveM / GTA)
